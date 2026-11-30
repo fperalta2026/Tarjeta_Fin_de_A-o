@@ -393,8 +393,9 @@ button:focus-visible {
   position: relative;
   display: grid;
   min-height: 100vh;
-  place-items: center;
+  place-items: start center;
   padding: 42px 22px;
+  scroll-margin-top: 0;
 }
 
 .card-view[hidden] { display: none; }
@@ -751,6 +752,31 @@ button:focus-visible {
 }
 
 .card-footer__star { color: #a94b44; }
+
+@media (min-width: 761px) {
+  .card-view { padding: 16px 22px 24px; }
+  .card-shell { padding: 23px clamp(30px, 4vw, 46px); }
+  .card-heading { margin-bottom: 18px; }
+  .eyebrow--dark { margin-bottom: 9px; }
+  .card-heading h2 { font-size: clamp(1.8rem, 3.4vw, 3rem); line-height: 1; }
+  .card-heading__names { margin-top: 9px; }
+  .card-layout { gap: clamp(22px, 3vw, 40px); }
+  .photo-frame__mat { min-height: 0; padding: 8px; }
+  .photo-frame img { max-height: 340px; }
+  .photo-frame figcaption { margin-top: 8px; font-size: 0.75rem; }
+  .letter { padding: 18px 22px; }
+  .letter h3 { margin-bottom: 9px; }
+  .letter__body { font-size: clamp(0.82rem, 1.05vw, 0.91rem); line-height: 1.48; }
+  .letter__body p { margin-bottom: 7px; }
+  .letter__body .letter__signoff { margin-top: 8px; }
+  .letter__signature { margin-top: 10px; }
+  .celebration { margin: 15px 0 11px; padding: 9px 0; }
+  .music-panel { min-height: 58px; padding: 8px 12px; }
+  .card-actions { margin-top: 10px; }
+  .button--secondary, .button--share { min-height: 38px; }
+  .share-status { min-height: 1em; margin-top: 4px; }
+  .card-footer { margin-top: 0; }
+}
 
 .balloons {
   position: fixed;

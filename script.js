@@ -86,6 +86,10 @@ function openCard() {
       cardView.classList.add("is-visible");
       startConfetti();
       cardTitle.focus({ preventScroll: true });
+      cardView.scrollIntoView({
+        behavior: prefersReducedMotion.matches ? "auto" : "smooth",
+        block: "start"
+      });
     });
     openButton.disabled = false;
     envelopeButton.disabled = false;
