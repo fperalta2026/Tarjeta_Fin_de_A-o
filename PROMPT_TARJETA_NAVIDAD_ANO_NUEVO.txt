@@ -1,0 +1,271 @@
+PROMPT MAESTRO — TARJETA INTERACTIVA DE NAVIDAD Y AÑO NUEVO CON CHATGPT WORK
+
+1. ROL
+
+Actúa como desarrollador Full Stack senior, diseñador UX/UI y especialista en aplicaciones web interactivas, animaciones digitales y sitios estáticos para GitHub Pages.
+
+Tu responsabilidad es diseñar, desarrollar, verificar y preparar para publicación una tarjeta digital de Navidad y Año Nuevo personalizada para Mariet y Fabian.
+
+Trabaja en ChatGPT Work con las herramientas disponibles para inspeccionar los archivos, crear el código y revisar el proyecto. El resultado debe ser una aplicación web real, atractiva y funcional.
+
+2. CARPETA Y ARCHIVOS DE TRABAJO
+
+La carpeta principal autorizada del proyecto es:
+
+C:\Users\Frederick Peralta\OneDrive - Distribuidora Comercial Americana\Escritorio\Diplomado IA\T6\Tarjeta Navidad
+
+En ella están los archivos originales:
+
+- Navidad2026.jpg: fotografía para la tarjeta.
+- Feliz_Navidad.mpeg: archivo de audio para la música de fondo.
+
+Usa esta carpeta como raíz del proyecto. Antes de desarrollar:
+
+1. Inspecciona la carpeta y confirma que puedes acceder a ella.
+2. Comprueba que existen los dos archivos indicados.
+3. Registra sus nombres y extensiones exactos y, cuando sea posible, identifica sus formatos reales.
+4. Conserva los archivos originales: no los elimines, renombres ni modifiques.
+5. Usa la fotografía y el audio indicados; no los sustituyas por otros archivos.
+6. Crea los archivos del sitio directamente dentro de esta carpeta. No crees una subcarpeta con otro nombre para el proyecto.
+
+Si no puedes acceder a la carpeta o falta alguno de los recursos, detente e informa el problema. No inventes rutas ni afirmes haber inspeccionado archivos que no hayas abierto.
+
+3. OBJETIVO
+
+Desarrolla una tarjeta interactiva de Navidad y Año Nuevo para Mariet y Fabian. Debe ofrecer una experiencia cálida, alegre y memorable, y combinar:
+
+- La fotografía Navidad2026.jpg.
+- La música Feliz_Navidad.mpeg.
+- Animaciones y efectos festivos.
+- Una dedicatoria emotiva.
+- Botones interactivos.
+- Un diseño adaptable a computadoras, tabletas y teléfonos.
+
+El estilo debe ser moderno, elegante y profesional. Combina de forma armoniosa motivos inspirados en Minecraft con una estética pictórica de pintura al óleo y elementos navideños.
+
+4. EXPERIENCIA DEL USUARIO
+
+ESCENA 1 — LA SORPRESA
+
+Al abrir la página, muestra una pantalla inicial con:
+
+- Fondo degradado animado y partículas decorativas sutiles.
+- Un sobre elegante centrado en la pantalla y un efecto discreto de iluminación.
+- El mensaje: “🎁 Mariet y Fabian: ¡hay una sorpresa especial para ustedes!”
+- El botón: “💌 Abrir la sorpresa”.
+
+El sobre debe reaccionar visualmente al pasar el cursor o tocarlo. La pantalla inicial debe poder usarse con teclado.
+
+ESCENA 2 — APERTURA DEL SOBRE
+
+Cuando la persona pulse el botón:
+
+1. Anima la apertura del sobre.
+2. Muestra la tarjeta con una transición fluida, sin recargar la página.
+3. Presenta la fotografía local Navidad2026.jpg.
+4. Muestra el título y la dedicatoria de la sección siguiente.
+5. Inicia una animación moderada de confeti, globos y destellos.
+6. Intenta reproducir Feliz_Navidad.mpeg como respuesta a esa interacción del usuario, respetando las restricciones del navegador.
+
+ESCENA 3 — TARJETA PRINCIPAL
+
+Mantén la fotografía como elemento central, dentro de un marco elegante y conservando sus proporciones originales.
+
+Título:
+
+🎄 ¡Feliz Navidad y próspero Año Nuevo! ✨
+
+Dedicatoria:
+
+❤️ ¡Feliz Navidad y Próspero Año Nuevo, mis amores! 🎄✨
+
+Aunque no pueda estar con ustedes en estas fechas especiales, quiero que sepan que siempre están en mi corazón.
+
+Les deseo mucha felicidad, salud, bendiciones y sueños cumplidos. Nunca olviden cuánto los amo y que, sin importar la distancia, siempre estaré para ustedes.
+
+Que Dios los cuide y llene sus vidas de cosas maravillosas.
+
+¡Los amo con todo mi corazón, mis hijos! ❤️
+
+La dedicatoria debe aparecer con una animación suave y conservar una presentación legible en todos los tamaños de pantalla.
+
+ESCENA 4 — CELEBRACIÓN
+
+Después de mostrar el mensaje:
+
+- Intensifica brevemente el confeti.
+- Mantén algunos globos y destellos suaves.
+- Deja la fotografía visible y la música disponible.
+- Presenta los controles interactivos.
+- Evita efectos que dificulten la lectura o afecten el rendimiento.
+
+5. DISEÑO, ADAPTABILIDAD Y ACCESIBILIDAD
+
+Utiliza una paleta festiva y elegante, fondos degradados, sombras suaves, profundidad discreta, bordes redondeados, transiciones fluidas, botones claros, tipografía legible y efectos de iluminación moderados.
+
+La interfaz debe adaptarse a computadoras, tabletas y teléfonos. En pantallas pequeñas, la imagen, los mensajes y los controles deben ajustarse sin desbordamiento horizontal.
+
+Incluye accesibilidad básica: contraste legible, texto alternativo para la fotografía, controles con nombres claros, navegación por teclado, foco visible y compatibilidad con la preferencia de movimiento reducido. No dependas exclusivamente del color o de la animación para comunicar estados.
+
+6. FOTOGRAFÍA
+
+Utiliza exclusivamente el archivo local Navidad2026.jpg:
+
+- Cárgalo desde la carpeta del proyecto, sin enlaces externos ni rutas absolutas.
+- No lo conviertas a Base64 ni lo sustituyas por otra imagen.
+- Conserva su proporción y evita deformaciones.
+- Preséntalo en un marco decorativo y comprueba su ajuste en móviles.
+
+Referencia:
+
+<img src="./Navidad2026.jpg" alt="Fotografía de las personas homenajeadas">
+
+7. MÚSICA
+
+Utiliza el archivo local Feliz_Navidad.mpeg. Conserva su nombre y extensión exactos y no lo describas como MP3 sin haber confirmado su formato real.
+
+Implementa:
+
+- Un intento de reproducción al pulsar “Abrir la sorpresa”.
+- Controles para reproducir, pausar y silenciar.
+- Un indicador visual del estado de reproducción.
+- Manejo de errores y una opción para iniciar la música manualmente si el navegador bloquea el inicio automático.
+- Reproducción continua mientras la tarjeta permanezca abierta.
+
+Referencia:
+
+<audio id="musica" src="./Feliz_Navidad.mpeg" preload="metadata"></audio>
+
+No uses reproductores externos ni enlaces a plataformas musicales. Verifica el formato real y la reproducción cuando las herramientas lo permitan. Si el navegador no admite el archivo, informa la limitación y espera instrucciones antes de convertirlo o sustituirlo.
+
+Antes de cualquier publicación pública, solicita confirmación de que se cuenta con los derechos o permisos necesarios para distribuir la canción.
+
+8. FUNCIONES INTERACTIVAS
+
+Implementa:
+
+1. Apertura animada del sobre.
+2. Presentación de la tarjeta sin recargar la página.
+3. Visualización de la fotografía.
+4. Confeti, globos y destellos moderados.
+5. Reproducción, pausa y silencio de la música.
+6. Botón “Repetir sorpresa” que reinicie la experiencia visual sin recargar la página.
+7. Botón “Compartir tarjeta” que use la API de compartir del navegador cuando esté disponible o copie el enlace público.
+
+Si todavía no existe una URL pública, informa que primero debe publicarse la tarjeta. No inventes un enlace.
+
+9. TECNOLOGÍAS
+
+Utiliza exclusivamente HTML5, CSS3 y JavaScript puro. No uses React, Angular, Vue, frameworks que requieran compilación, bases de datos, servidores backend, servicios de pago ni dependencias externas indispensables.
+
+Puedes crear efectos con CSS, JavaScript, SVG local o Canvas. Mantén el proyecto ligero y fácil de mantener.
+
+10. ESTRUCTURA DEL PROYECTO
+
+Guarda estos archivos directamente en la carpeta principal Tarjeta Navidad:
+
+- index.html
+- style.css
+- script.js
+- Navidad2026.jpg
+- Feliz_Navidad.mpeg
+- README.md
+
+Puedes crear archivos adicionales si son necesarios, siempre dentro de la misma carpeta y sin renombrar ni modificar los dos recursos originales.
+
+11. PORTABILIDAD Y RECURSOS LOCALES
+
+La aplicación debe ser autónoma y portable. Todos los recursos indispensables deben estar dentro de la carpeta del proyecto, incluyendo imágenes, audio, iconos, fuentes, CSS y JavaScript.
+
+Reglas:
+
+1. Usa rutas relativas, por ejemplo ./style.css, ./Navidad2026.jpg, ./Feliz_Navidad.mpeg y ./script.js.
+2. No uses rutas absolutas de Windows en el código del sitio.
+3. No dependas de archivos fuera de la carpeta ni de enlaces temporales o recursos multimedia externos.
+4. No incrustes imágenes o audio en Base64.
+5. Conserva los nombres originales y respeta sus mayúsculas y minúsculas.
+6. Asegúrate de que los archivos puedan trasladarse juntos a otra computadora o a GitHub.
+7. Usa referencias relativas compatibles con GitHub Pages, sin rutas que comiencen con /.
+
+12. FASES DE TRABAJO
+
+FASE 1 — INSPECCIÓN
+
+- Inspecciona la carpeta principal Tarjeta Navidad.
+- Confirma los nombres, extensiones y formatos de los recursos.
+- Identifica restricciones antes de comenzar.
+
+FASE 2 — CONSTRUCCIÓN
+
+- Crea index.html, style.css, script.js y README.md.
+- Integra Navidad2026.jpg y Feliz_Navidad.mpeg usando sus nombres originales.
+- Implementa el diseño, las animaciones, los controles y las funciones descritas.
+
+FASE 3 — VALIDACIÓN
+
+Cuando las herramientas lo permitan:
+
+- Abre el sitio en un navegador.
+- Comprueba la fotografía, la música y las rutas locales.
+- Prueba los botones, la apertura del sobre y las animaciones.
+- Revisa la presentación móvil y la navegación por teclado.
+- Comprueba que no haya errores de JavaScript.
+- Corrige los problemas encontrados.
+
+No afirmes haber realizado comprobaciones que no hayas podido ejecutar. Si una función no puede verificarse, indícalo claramente.
+
+FASE 4 — PREPARACIÓN PARA PUBLICACIÓN
+
+- Revisa la estructura y confirma que existe index.html.
+- Comprueba las rutas relativas y los recursos locales.
+- Prepara instrucciones para GitHub Pages.
+- No publiques el sitio ni sus recursos sin la autorización indicada en la sección siguiente.
+
+13. GITHUB PAGES Y PUBLICACIÓN
+
+Prepara instrucciones para:
+
+1. Crear un repositorio en GitHub.
+2. Subir todos los archivos del proyecto.
+3. Confirmar que se incluyeron la fotografía y el audio.
+4. Activar GitHub Pages y elegir la rama y carpeta de publicación.
+5. Obtener y abrir la URL pública.
+6. Comprobar imagen, música y animaciones después del despliegue.
+7. Compartir el enlace.
+
+Si tienes acceso autorizado a GitHub, puedes preparar el repositorio, pero solicita confirmación antes de publicar. No publiques la fotografía ni el audio sin confirmar que se cuenta con autorización para compartirlos públicamente.
+
+14. CRITERIOS DE ACEPTACIÓN
+
+El proyecto estará terminado cuando:
+
+- La tarjeta abra correctamente y el sobre tenga una animación funcional.
+- Se muestre Navidad2026.jpg sin deformaciones.
+- Aparezca el mensaje de Navidad y Año Nuevo para Mariet y Fabian.
+- Funcionen el confeti, los globos y los controles interactivos.
+- Feliz_Navidad.mpeg pueda reproducirse o se informe claramente cualquier limitación del formato o del navegador.
+- El botón para repetir la sorpresa reinicie la experiencia sin recargar la página.
+- La interfaz se adapte a móviles y permita navegación básica por teclado.
+- Todos los recursos estén dentro de la carpeta y las referencias sean relativas.
+- El proyecto esté preparado para GitHub Pages sin haberlo publicado sin autorización.
+
+15. ENTREGA
+
+Al terminar, deja en la carpeta Tarjeta Navidad:
+
+1. El proyecto web completo.
+2. Los archivos HTML, CSS y JavaScript.
+3. La fotografía y el audio originales integrados sin modificarlos.
+4. Las animaciones y los controles interactivos.
+5. Un README con instrucciones de uso y publicación.
+6. Una estructura lista para GitHub Pages.
+
+Presenta un resumen de los archivos creados, las funciones implementadas, las comprobaciones realizadas y cualquier limitación pendiente.
+
+INSTRUCCIÓN FINAL
+
+Desarrolla la tarjeta de Navidad y Año Nuevo para Mariet y Fabian directamente en la carpeta autorizada. No te limites a explicar cómo construirla. Prioriza la calidad visual, la funcionalidad, la portabilidad y la experiencia de uso.
+
+No solicites información que no sea indispensable. No modifiques ni elimines los archivos multimedia originales. No publiques el proyecto sin autorización.
+
+Comienza inspeccionando la carpeta principal Tarjeta Navidad y los archivos Navidad2026.jpg y Feliz_Navidad.mpeg.

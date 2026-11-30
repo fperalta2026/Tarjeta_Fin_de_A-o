@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102b23">
+    <meta name="description" content="Una tarjeta especial de Navidad y Año Nuevo para Mariet y Fabian.">
+    <title>Una Navidad para Mariet y Fabian</title>
+    <link rel="preload" as="image" href="./Navidad2026.jpg">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient--left" aria-hidden="true"></div>
+    <div class="ambient ambient--right" aria-hidden="true"></div>
+    <div class="snowfield" aria-hidden="true"></div>
+
+    <main class="app">
+      <section class="intro" id="intro" aria-labelledby="intro-title">
+        <div class="intro__content">
+          <p class="eyebrow"><span class="eyebrow__line"></span> Una celebración para recordar</p>
+          <p class="intro__season">NAVIDAD <span>✦</span> AÑO NUEVO <span class="pixel-tree" aria-hidden="true"></span></p>
+          <h1 id="intro-title">Una sorpresa para<br><span>Mariet y Fabian</span></h1>
+          <p class="intro__copy">Un abrazo lleno de amor, preparado especialmente para ustedes.</p>
+
+          <button class="envelope-wrap" id="envelopeButton" type="button" aria-label="Abrir la sorpresa">
+            <div class="envelope-glow"></div>
+            <div class="envelope">
+              <div class="envelope__letter">
+                <span>Con todo mi amor</span>
+                <span class="envelope__letter-star">✦</span>
+              </div>
+              <div class="envelope__back"></div>
+              <div class="envelope__front"></div>
+              <div class="envelope__flap"></div>
+              <div class="envelope__seal">✦</div>
+            </div>
+          </button>
+
+          <button class="button button--open" id="openButton" type="button">
+            <span class="button__icon" aria-hidden="true">✉</span>
+            Abrir la sorpresa
+            <span class="button__arrow" aria-hidden="true">↗</span>
+          </button>
+          <p class="intro__hint">Pulsa el botón o el sobre para descubrir tu tarjeta</p>
+        </div>
+
+        <div class="intro__footer" aria-hidden="true">
+          <span>HECHA CON AMOR</span>
+          <span class="intro__footer-dot">✦</span>
+          <span>NAVIDAD 2026</span>
+        </div>
+      </section>
+
+      <section class="card-view" id="cardView" aria-labelledby="cardTitle" hidden>
+        <div class="card-shell">
+          <div class="card-shell__edge" aria-hidden="true"></div>
+          <header class="card-heading">
+            <p class="eyebrow eyebrow--dark"><span class="eyebrow__line"></span> Con cariño, en esta Navidad</p>
+            <h2 id="cardTitle" tabindex="-1">Feliz Navidad <span>y Próspero Año Nuevo</span></h2>
+            <p class="card-heading__names">Para Mariet y Fabian <span aria-hidden="true">✦</span></p>
+          </header>
+
+          <div class="card-layout">
+            <figure class="photo-frame">
+              <div class="photo-frame__mat">
+                <img
+                  src="./Navidad2026.jpg"
+                  alt="Fotografía de las personas homenajeadas"
+                  width="1620"
+                  height="911"
+                  fetchpriority="high"
+                >
+              </div>
+              <figcaption><span aria-hidden="true">✦</span> Un recuerdo para guardar en el corazón</figcaption>
+            </figure>
+
+            <article class="letter">
+              <div class="letter__ornament" aria-hidden="true">✳</div>
+              <p class="letter__kicker">Para ustedes, mis amores</p>
+              <h3>Con todo mi cariño</h3>
+              <div class="letter__body">
+                <p>❤️ ¡Feliz Navidad y Próspero Año Nuevo, mis amores! 🎄✨</p>
+                <p>Aunque no pueda estar con ustedes en estas fechas especiales, quiero que sepan que siempre están en mi corazón.</p>
+                <p>Les deseo mucha felicidad, salud, bendiciones y sueños cumplidos. Nunca olviden cuánto los amo y que, sin importar la distancia, siempre estaré para ustedes.</p>
+                <p>Que Dios los cuide y llene sus vidas de cosas maravillosas.</p>
+                <p class="letter__signoff">¡Los amo con todo mi corazón, mis hijos! <span aria-hidden="true">❤️</span></p>
+              </div>
+              <div class="letter__signature" aria-hidden="true">
+                <span>Con amor,</span>
+                <span class="letter__signature-mark">✦</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="celebration" aria-hidden="true">
+            <span class="celebration__label">PAZ <i>✦</i> AMOR <i>✦</i> ALEGRÍA</span>
+            <span class="celebration__year">2026 <b>→</b> 2027</span>
+          </div>
+
+          <div class="music-panel" role="group" aria-label="Controles de música">
+            <div class="music-panel__identity">
+              <span class="music-disc" aria-hidden="true"><span>♫</span></span>
+              <span class="music-panel__text">
+                <span class="music-panel__title">Música navideña</span>
+                <span class="music-panel__status" id="musicStatus" role="status" aria-live="polite">Lista para reproducir</span>
+              </span>
+            </div>
+            <div class="music-panel__controls">
+              <button class="icon-button" id="musicToggle" type="button" aria-label="Reproducir música" title="Reproducir música">
+                <span id="playIcon" aria-hidden="true">▶</span>
+              </button>
+              <button class="icon-button icon-button--quiet" id="muteButton" type="button" aria-label="Silenciar música" aria-pressed="false" title="Silenciar música">
+                <span id="muteIcon" aria-hidden="true">◖))</span>
+              </button>
+            </div>
+          </div>
+
+          <nav class="card-actions" aria-label="Acciones de la tarjeta">
+            <button class="button button--secondary" id="repeatButton" type="button">
+              <span aria-hidden="true">↺</span> Repetir sorpresa
+            </button>
+            <button class="button button--share" id="shareButton" type="button">
+              <span aria-hidden="true">↗</span> Compartir tarjeta
+            </button>
+          </nav>
+          <p class="share-status" id="shareStatus" role="status" aria-live="polite"></p>
+
+          <footer class="card-footer">
+            <span>Con amor, siempre</span>
+            <span class="card-footer__star" aria-hidden="true">✦</span>
+            <span>Felices fiestas</span>
+          </footer>
+        </div>
+
+        <div class="balloons balloons--one" aria-hidden="true"><span></span><i></i></div>
+        <div class="balloons balloons--two" aria-hidden="true"><span></span><i></i></div>
+        <div class="balloons balloons--three" aria-hidden="true"><span></span><i></i></div>
+      </section>
+    </main>
+
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+    <audio id="musica" preload="metadata" loop>
+      <source src="./Feliz_Navidad.mpeg" type="audio/mpeg">
+    </audio>
+    <noscript>
+      <p class="noscript-message">Activa JavaScript para abrir la tarjeta y usar sus controles.</p>
+    </noscript>
+  </body>
+</html>
